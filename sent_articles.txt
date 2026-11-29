@@ -975,3 +975,6 @@ Artificial Intelligence Stocks: The 10 Best AI Companies | Investing - US News M
 From Biology to Silicon: How a Real Neuron Inspired the Artificial Perceptron
 Artificial intelligence is democratising interference operations - The International Institute for Strategic Studies
 PODCAST: Where the artificial intelligence boom goes next - Reuters
+Innovation, Competition, and the Future of AI
+How Artificial Intelligence Is Transforming Digital Marketing in Qatar
+Building an ML Prediction Dashboard Using Python and Streamlit

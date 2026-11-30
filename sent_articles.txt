@@ -978,3 +978,6 @@ PODCAST: Where the artificial intelligence boom goes next - Reuters
 Innovation, Competition, and the Future of AI
 How Artificial Intelligence Is Transforming Digital Marketing in Qatar
 Building an ML Prediction Dashboard Using Python and Streamlit
+Linear Algebra for Deep Learning: Understanding the Mathematics Behind Neural Networks and LLMs
+Tesla Optimus: How Humanoid Robots Could Change the Future of Work
+From Pixels to Skeletons: Human Pose Estimation with Deep Learning

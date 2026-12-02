@@ -981,3 +981,6 @@ Building an ML Prediction Dashboard Using Python and Streamlit
 Linear Algebra for Deep Learning: Understanding the Mathematics Behind Neural Networks and LLMs
 Tesla Optimus: How Humanoid Robots Could Change the Future of Work
 From Pixels to Skeletons: Human Pose Estimation with Deep Learning
+Can AI Predict Which Tests Will Fail? A Machine Learning Experiment
+NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI - New York University
+Artificial intelligence fears and profits play yin-and-yang roles in California politics - CalMatters

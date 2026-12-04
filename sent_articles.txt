@@ -987,3 +987,6 @@ Artificial intelligence fears and profits play yin-and-yang roles in California 
 Deploying a Machine Learning Model as an API with FastAPI and Streamlit
 Stop Searching 20 Websites for Free Machine Learning Notes — Here Is a Better Way
 Teaching a Lander to See: Two Months Inside ISRO’s Propulsion Complex
+Backpropagation by Hand: Understanding How Neural Networks Learn
+Artificial intelligence and the future of public opinion research - Nature
+Where the name artificial intelligence came from and why super intelligence is something else altogether - The Conversation

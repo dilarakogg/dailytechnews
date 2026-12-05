@@ -990,3 +990,6 @@ Teaching a Lander to See: Two Months Inside ISRO’s Propulsion Complex
 Backpropagation by Hand: Understanding How Neural Networks Learn
 Artificial intelligence and the future of public opinion research - Nature
 Where the name artificial intelligence came from and why super intelligence is something else altogether - The Conversation
+Is AI Threatening the Foundations of Modern Cryptography? What Really Happened on December 1, 2026?
+Artificial intelligence is coming for cryptography - The Economist
+Human Intelligence in an Age of Artificial Intelligence - Middlebury

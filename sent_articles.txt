@@ -1005,3 +1005,6 @@ Artificial Intelligence for Aging and Cancer Research - Temple Now
 Building a Machine Learning-Based Flood Early-Warning System for Sri Lanka: Combining IoT and…
 Agents of Change: The Current State of Artificial Intelligence Policy - House Judiciary Committee Republicans | (.gov)
 AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Across Disciplines - UC San Diego Today
+Understanding Large Language Models (LLMs): A Gentle Introduction with Math
+PERENCANAAN SDM DALAM MENGHADAPI PERKEMBANGAN ARTIFICIAL INTELLIGENCE PADA PT TELKOM INDONESIA…
+Scaling Time-Series Forecasting with Azure ML: From 48 Hours to 2 Hours

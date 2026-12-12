@@ -1011,3 +1011,6 @@ Scaling Time-Series Forecasting with Azure ML: From 48 Hours to 2 Hours
 Decoding the Human Brain
 The Ark of Weights: Why We Should Build a Machine That Remembers for Us
 New Graduate Class on Artificial Intelligence to Culminate in Students Offering Policy Recommendations to State Legislators - UConn Today
+litert-go: On-Device ML Inference with Go and Google’s LiteRT
+Customer Churn Prediction Using PostgreSQL and Machine Learning
+Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes - The 74 Million

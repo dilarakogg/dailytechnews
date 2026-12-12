@@ -1008,3 +1008,6 @@ AI Is for Every Major: New UC San Diego Course Brings Artificial Intelligence Ac
 Understanding Large Language Models (LLMs): A Gentle Introduction with Math
 PERENCANAAN SDM DALAM MENGHADAPI PERKEMBANGAN ARTIFICIAL INTELLIGENCE PADA PT TELKOM INDONESIA…
 Scaling Time-Series Forecasting with Azure ML: From 48 Hours to 2 Hours
+Decoding the Human Brain
+The Ark of Weights: Why We Should Build a Machine That Remembers for Us
+New Graduate Class on Artificial Intelligence to Culminate in Students Offering Policy Recommendations to State Legislators - UConn Today

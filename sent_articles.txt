@@ -1014,3 +1014,6 @@ New Graduate Class on Artificial Intelligence to Culminate in Students Offering 
 litert-go: On-Device ML Inference with Go and Google’s LiteRT
 Customer Churn Prediction Using PostgreSQL and Machine Learning
 Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes - The 74 Million
+Deep Learning Buzz wOrds and what they do!!
+The Course Machine Learning Assumes You’ve Taken
+Opinion | Can Artificial Intelligence Write Good Novels? - WSJ

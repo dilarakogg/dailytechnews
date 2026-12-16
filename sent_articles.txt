@@ -1023,3 +1023,6 @@ How artificial intelligence reveals distinct narrative patterns in protest-relat
 AI could help prevent rheumatoid arthritis before the pain begins
 Artificial intelligence for peer review - Nature
 Can Artificial Intelligence Teach Reading? At Alpha School, Answer Could Be Yes - The74million
+The AI Math Avalanche Has Begun. Can Mathematicians Keep Up?
+Teaching AI to Imagine: Can Machines Build Their Own Understanding of Reality?
+The Art of Regularization: When Learning Less Predicts More

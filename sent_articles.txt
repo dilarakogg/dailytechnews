@@ -1038,3 +1038,6 @@ The Architecture of Agentic Systems: From Single Agents to Multi-Agent Collabora
 York Students Explore Readiness for Artificial Intelligence - York College
 Artificial intelligence scaling competes with the clean energy transition for critical minerals - Nature
 How artificial intelligence is shaping UMass - Massachusetts Daily Collegian
+Consultant Machine Learning: What ML Model Consulting Services Check Before a Training Run
+Understanding Neural Networks Intuitively Pt. II: Loss Functions
+Building a More Adaptive and Engaging Ads Retrieval System at Pinterest

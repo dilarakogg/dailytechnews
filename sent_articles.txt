@@ -1041,3 +1041,6 @@ How artificial intelligence is shaping UMass - Massachusetts Daily Collegian
 Consultant Machine Learning: What ML Model Consulting Services Check Before a Training Run
 Understanding Neural Networks Intuitively Pt. II: Loss Functions
 Building a More Adaptive and Engaging Ads Retrieval System at Pinterest
+Understanding What Drives a Machine Learning Model - Sobol Sensitivity Analysis and SHAP Explained
+Opinion | Enough With the Artificial Intelligence Doomerism - WSJ
+What Pilots Learned From Autopilot Could Change How Doctors Use Artificial Intelligence - Harvard Medical School

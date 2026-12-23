@@ -1044,3 +1044,6 @@ Building a More Adaptive and Engaging Ads Retrieval System at Pinterest
 Understanding What Drives a Machine Learning Model - Sobol Sensitivity Analysis and SHAP Explained
 Opinion | Enough With the Artificial Intelligence Doomerism - WSJ
 What Pilots Learned From Autopilot Could Change How Doctors Use Artificial Intelligence - Harvard Medical School
+This bacteria-powered computer gets more powerful as it grows
+A Study of the Incorporation of Artificial Intelligence in Language Learning | Angwaomaodoko | Path…
+How Artificial Intelligence Is Learning to Detect Breast Cancer Through Medical Images

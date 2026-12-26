@@ -1053,3 +1053,6 @@ New York Enacts Laws Applicable to Developers of Artificial Intelligence - Mayer
 Artificial Intelligence and Its Uses Dominated the Headlines in 2026 - National Catholic Register
 Artificial intelligence and the value of thinking for oneself - Latinoamérica 21
 Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Artificial Intelligence - Georgetown University
+Understanding of Loss Functions & Objective Functions in Machine Learning
+Attention Is All You Need: The 2017 Paper Behind ChatGPT, Claude and AI Agents
+Body, Soul, and … Artificial Intelligence? - The Banner

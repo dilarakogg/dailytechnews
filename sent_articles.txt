@@ -1056,3 +1056,6 @@ Georgetown Releases New Principles Inspired by Jesuit Values To Help Navigate Ar
 Understanding of Loss Functions & Objective Functions in Machine Learning
 Attention Is All You Need: The 2017 Paper Behind ChatGPT, Claude and AI Agents
 Body, Soul, and … Artificial Intelligence? - The Banner
+Model Evaluation and Validation in Deep Learning
+Deep learning’i ücretsiz öğrenmek için 6 kaynak
+Day #16 of Learning Python for Data Science and Machine Learning

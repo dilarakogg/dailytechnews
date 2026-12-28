@@ -1059,3 +1059,6 @@ Body, Soul, and … Artificial Intelligence? - The Banner
 Model Evaluation and Validation in Deep Learning
 Deep learning’i ücretsiz öğrenmek için 6 kaynak
 Day #16 of Learning Python for Data Science and Machine Learning
+How Does Machine Learning Actually Learn? Understanding the Technology Behind Everyday AI
+What Is the IQ of Artificial Intelligence? Why There Is No Single Number
+Large Language Models, Part 2: Self-Attention

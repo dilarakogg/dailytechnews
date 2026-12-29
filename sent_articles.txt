@@ -1062,3 +1062,6 @@ Day #16 of Learning Python for Data Science and Machine Learning
 How Does Machine Learning Actually Learn? Understanding the Technology Behind Everyday AI
 What Is the IQ of Artificial Intelligence? Why There Is No Single Number
 Large Language Models, Part 2: Self-Attention
+AI Middleware: The Missing Infrastructure Behind Enterprise AI
+7 Everyday Tasks You Can Do Faster With AI (Even If You’re Not Tech-Savvy)
+On Painters, Photographers and Image Generators

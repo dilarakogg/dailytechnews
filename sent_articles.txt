@@ -1065,3 +1065,6 @@ Large Language Models, Part 2: Self-Attention
 AI Middleware: The Missing Infrastructure Behind Enterprise AI
 7 Everyday Tasks You Can Do Faster With AI (Even If You’re Not Tech-Savvy)
 On Painters, Photographers and Image Generators
+Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us - Electronic Frontier Foundation
+Congressional Research Service Examines Current Issues in Artificial Intelligence and AI Regulation, Including Implications for Financial Services - Consumer Finance Monitor
+When Artificial Intelligence Meets Cancer: What It Means for Survivors - Cure Today
